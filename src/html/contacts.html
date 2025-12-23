@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты QScape | IT-компания Нижний Новгород</title>
+  <link rel="stylesheet" href="/css/main.min.css">
+</head>
+<body>
+  <div class="container">
+    <div class="main-column">
+      
+      @@include('partials/_header.html')
+      
+      <div class="main-content">
+        
+        <section class="contacts-section">
+          <h1 class="page-title">Контакты</h1>
+          
+          <div class="contact-card-container">
+            <div class="contact-card">
+              <div class="contact-info">
+                <h2 class="contact-title">QScape в Нижнем Новгороде</h2>
+                <p class="contact-phone">+7 (920) 067-84-67</p>
+                <p class="contact-address">603155, Нижегородская область, г. Нижний Новгород, ул. Ковалихинская, д. 72Б</p>
+              </div>
+              
+              <div class="manager-section">
+                <img src="/assets/images/img_image_3.png" alt="Руководитель QScape" class="manager-avatar">
+                <p class="manager-name">Монахов Роман Робертович</p>
+                <p class="manager-title">Руководитель QScape</p>
+                <button class="feedback-button open-modal-btn">Обратная связь</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="map-section">
+          <iframe
+            title="Карта офиса QScape"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=44.025368392467506%2C56.32126539722288%2C44.028629958629615%2C56.32272895149296&amp;layer=mapnik"
+            class="map-iframe"
+            allowFullScreen
+            loading="lazy">
+          </iframe>
+        </section>
+        
+      </div>
+
+      @@include('partials/_footer.html')
+      
+    </div>
+  </div>
+
+  @@include('partials/_modal.html')
+  
+  <script src="/js/main.js"></script>
+</body>
+</html>

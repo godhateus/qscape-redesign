@@ -1,0 +1,78 @@
+.cta-section {
+  width: 100%;
+  max-width: $content-max-width;
+  margin: 0 auto;
+  padding: 0 16px;
+  
+  @include md {
+    padding: 0 32px;
+  }
+}
+
+.cta-container {
+  background-color: $color-primary;
+  border-radius: 20px;
+  padding: 48px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: center;
+  text-align: center;
+  margin: 0;
+  
+  @include sm {
+    padding: 56px 32px;
+  }
+  
+  @include md {
+    padding: 64px 48px;
+  }
+}
+
+.cta-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cta-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  
+  @include sm {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+.cta-button {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: $color-white;
+  border: 1px solid $color-white;
+  border-radius: 10px;
+  padding: 16px 24px;
+  width: 100%;
+  transition: transform $transition-base;
+  
+  &:hover {
+    transform: scale(1.05);
+  }
+  
+  @include sm {
+    width: auto;
+    min-width: 250px;
+  }
+  
+  &-primary {
+    @include button-gradient;
+  }
+  
+  &-secondary {
+    background: linear-gradient(90deg, $color-secondary 0%, $color-primary 100%);
+  }
+}
+

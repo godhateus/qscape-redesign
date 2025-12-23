@@ -1,0 +1,222 @@
+.contacts-section {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 95%;
+  align-items: flex-start;
+  margin: auto;
+  
+  @include md {
+    gap: 48px;
+  }
+}
+
+.page-title {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: $color-black;
+  text-decoration: underline;
+  text-decoration-color: $color-primary;
+  text-decoration-thickness: 5px;
+  text-underline-offset: 10px;
+  
+  @include sm {
+    font-size: 40px;
+  }
+  
+  @include lg {
+    font-size: 48px;
+  }
+}
+
+.contact-card-container {
+  width: 100%;
+  position: relative;
+}
+
+.contact-card {
+  background-color: $color-primary;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 24px 16px;
+  border-radius: 8px;
+  
+  @include sm {
+    padding: 44px 24px;
+  }
+  
+  @include md {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 100%;
+  margin-bottom: 24px;
+  
+  @include md {
+    width: 64%;
+    margin-bottom: 0;
+  }
+}
+
+.contact-title {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: $color-white;
+  
+  @include sm {
+    font-size: 22px;
+  }
+  
+  @include lg {
+    font-size: 24px;
+  }
+}
+
+.contact-phone,
+.contact-address {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.25;
+  color: $color-white;
+  
+  @include sm {
+    font-size: 20px;
+  }
+}
+
+.contact-address {
+  @include lg {
+    width: 68%;
+  }
+}
+
+.manager-section {
+  background-color: $color-black;
+  padding: 24px 16px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  
+  @include sm {
+    padding: 32px 24px;
+    width: 28%;
+    align-self: center;
+  }
+  
+  @include md {
+    width: 28%;
+    align-self: center;
+  }
+}
+
+.manager-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  
+  @include sm {
+    width: 70px;
+    height: 70px;
+  }
+  
+  @include lg {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+.manager-name,
+.manager-title {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.25;
+  color: $color-white;
+  text-align: center;
+}
+
+.manager-name {
+  @include sm {
+    font-size: 18px;
+  }
+  
+  @include lg {
+    font-size: 20px;
+  }
+}
+
+.manager-title {
+  @include sm {
+    font-size: 15px;
+  }
+  
+  @include lg {
+    font-size: 16px;
+  }
+}
+
+.feedback-button {
+  @include button-gradient;
+  border-radius: 10px;
+  padding: 8px 24px;
+  border: none;
+  color: $color-white;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.25;
+  cursor: pointer;
+  transition: all $transition-base;
+  
+  &:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(31, 98, 167, 0.3);
+  }
+  
+  @include sm {
+    font-size: 18px;
+    padding: 10px 28px;
+  }
+  
+  @include lg {
+    font-size: 20px;
+    padding: 8px 34px;
+  }
+}
+
+.map-section {
+  width: 95%;
+  height: 300px;
+  margin: auto;
+  
+  @include sm {
+    height: 400px;
+  }
+  
+  @include md {
+    height: 500px;
+  }
+  
+  @include lg {
+    height: 702px;
+  }
+}
+
+.map-iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 8px;
+}

@@ -1,0 +1,105 @@
+.hero-title {
+  font-size: 32px;
+  font-weight: 900;
+  line-height: 1.2;
+  color: $color-black;
+  
+  @include sm {
+    font-size: 42px;
+  }
+  
+  @include md {
+    font-size: 48px;
+  }
+  
+  @include lg {
+    font-size: 56px;
+  }
+  
+  @include xl {
+    font-size: 64px;
+  }
+}
+
+.section-title,
+.features-title {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: $color-black;
+  text-align: center;
+  
+  @include sm {
+    font-size: 32px;
+  }
+  
+  @include md {
+    font-size: 32px;
+  }
+  
+  @include lg {
+    font-size: 36px;
+  }
+  
+  @include xl {
+    font-size: 41px;
+  }
+}
+
+.features-title {
+  text-align: left;
+}
+
+.cta-title {
+  font-size: 28px;
+  font-weight: 900;
+  line-height: 1.2;
+  color: $color-white;
+  
+  @include lg {
+    font-size: 42px;
+  }
+  
+  @include xl {
+    font-size: 52px;
+  }
+}
+
+.hero-description {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: $color-black;
+  margin-top: 14px;
+  
+  @include sm {
+    font-size: 18px;
+  }
+  
+  @include md {
+    font-size: 20px;
+  }
+  
+  @include lg {
+    font-size: 22px;
+  }
+  
+  @include xl {
+    font-size: 24px;
+  }
+}
+
+.services-description {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: $color-black;
+  margin-top: 24px;
+}
+
+.cta-description {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: $color-white;
+}

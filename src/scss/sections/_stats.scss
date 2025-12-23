@@ -1,0 +1,70 @@
+.stats-section {
+  background-color: $color-bg-light;
+  width: 100%;
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 48px 0;
+  box-shadow: 0 0 0 100vmax $color-bg-light;
+  clip-path: inset(0 -100vmax);
+
+  @include sm {
+    padding: 64px 0;
+  }
+}
+
+.stats-container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px; 
+  
+  @include sm {
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 0 24px;
+  }
+
+  @include lg {
+    padding: 0 56px;
+  }
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 32px;
+  font-weight: 900;
+  line-height: 1.2;
+  color: $color-primary;
+  
+  @include sm {
+    font-size: 40px;
+  }
+  
+  @include lg {
+    font-size: 48px;
+  }
+}
+
+.stat-text {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.25;
+  color: $color-black;
+  
+  @include md {
+    font-size: 18px;
+  }
+  
+  @include lg {
+    font-size: 20px;
+  }
+}

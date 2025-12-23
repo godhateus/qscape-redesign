@@ -1,0 +1,90 @@
+.features-section {
+  background-color: $color-bg-light;
+  width: 100%;
+  position: relative;
+  padding: 48px 0;
+  box-shadow: 0 0 0 100vmax $color-bg-light;
+  clip-path: inset(0 -100vmax); 
+  
+  @include md {
+    padding: 64px 0;
+  }
+}
+
+.features-container {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  width: 100%;
+  max-width: $content-max-width;
+  margin: 0 auto;
+  padding: 0 16px;
+
+  @include sm {
+    padding: 0 32px;
+  }
+  
+  @include lg {
+    padding: 0 56px;
+  }
+}
+
+.features-header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-start;
+  text-decoration: underline;
+  text-decoration-color: $color-primary;
+  text-decoration-thickness: 5px;
+  text-underline-offset: 10px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  width: 100%;
+  
+  @include sm {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  @include md {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 32px 24px;
+  background-color: $color-white;
+  border-radius: 10px;
+  transition: box-shadow $transition-base;
+  
+  &:hover {
+    box-shadow: 0 8px 25px rgba(31, 98, 167, 0.15);
+  }
+}
+
+.feature-icon {
+  width: 48px;
+  height: 48px;
+}
+
+.feature-title {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: $color-black;
+  margin-top: 24px;
+}
+
+.feature-description {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.25;
+  color: $color-black;
+}
